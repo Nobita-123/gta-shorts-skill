@@ -8,7 +8,6 @@
 
 A daily GTA 6 viral-shorts workflow as an Agent Skill — find fresh strange/funny moments, cut under-20-second vertical clips, add hook captions, credit the source, check for repeats, and post 3–4 a day.
 
-Proven in production: **48 shorts posted to @sam.ai.expert (28 Nov – 7 Dec 2026)**, same clips to Facebook Page "Gta 6". Week 1: 820 views in 7 days, 79% from non-followers.
 
 ## Say hi — it asks you first
 
