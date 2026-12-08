@@ -1,0 +1,11 @@
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+!skills/
+posted-log.md
+SOURCES.md
+__pycache__/
+
+.agents/skills/
